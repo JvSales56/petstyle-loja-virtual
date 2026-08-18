@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  /* ==========================
+     CORES DA PET&STYLE
+  ========================== */
+
+  --color-pet-primary: #d97706;
+  --color-pet-primary-hover: #b45309;
+
+  --color-pet-background: #fafaf9;
+  --color-pet-background-soft: #fffbeb;
+
+  --color-pet-surface: #ffffff;
+
+  --color-pet-text: #292524;
+  --color-pet-text-secondary: #57534e;
+
+  --color-pet-border: #e7e5e4;
+
+  --color-pet-footer: #1c1917;
+  --color-pet-footer-text: #a8a29e;
+
+  /* ==========================
+     CORES DE DESTAQUE
+  ========================== */
+
+  --color-pet-accent: #f59e0b;
+  --color-pet-accent-soft: #fef3c7;
+}
